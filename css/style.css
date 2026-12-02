@@ -4587,3 +4587,108 @@ h1,h2,h3,.brand,.card-caption h2,.career-divider,.career-intro h2,.future-panel 
 .page-home .doll-frame {
     clip-path: polygon(0 0, 100% 0, 100% 100%, 22% 100%, 22% 89%, 0 89%);
 }
+
+/* Верхняя композиция главной: портрет, аксессуары и цветок. */
+.page-home .decor {
+    z-index: -1;
+}
+
+.page-home .hero-art .portrait {
+    top: 0;
+    bottom: auto;
+    left: 54%;
+    width: 100%;
+    height: auto;
+    max-height: 100%;
+    object-position: center top;
+    transform: translateX(-50%);
+}
+
+.page-home .hero-art .lily {
+    top: clamp(350px, 36vw, 610px);
+    left: -9%;
+    width: clamp(120px, 18vw, 265px);
+    z-index: 3;
+    pointer-events: none;
+}
+
+.page-home .eye-detail {
+    top: 9%;
+    z-index: 2;
+    width: clamp(100px, 13vw, 205px);
+    height: auto;
+    opacity: 1;
+    filter: none;
+}
+
+.page-home .side-words {
+    z-index: 2;
+    top: 38%;
+    text-shadow: 0 1px 5px #07111c, 0 0 9px #07111c;
+}
+
+.page-home .doll-frame {
+    clip-path: none;
+    filter: drop-shadow(0 10px 18px rgba(0, 0, 0, .45));
+}
+
+@media (max-width: 991px) {
+    .page-home .hero-art .portrait {
+        left: 50%;
+        width: auto;
+        height: 100%;
+    }
+
+    .page-home .hero-art .lily {
+        top: auto;
+        bottom: -5%;
+        left: -3%;
+        width: clamp(90px, 19vw, 160px);
+    }
+
+    .page-home .eye-detail {
+        left: 1%;
+        width: clamp(75px, 20vw, 140px);
+    }
+
+    .page-home .side-words {
+        display: none;
+    }
+}
+
+.page-home .eye-detail {
+    left: -3%;
+    clip-path: polygon(5% 19%, 92% 14%, 96% 81%, 8% 86%);
+}
+
+@media (max-width: 991px) {
+    .page-home .eye-detail {
+        left: 1%;
+    }
+}
+
+#philadelphia .project-card img,
+.home-cards a[href$="#philadelphia"] img {
+    object-position: 69% center;
+    filter: brightness(1.05) saturate(1.02);
+}
+
+.page-career .career-art img {
+    object-position: center bottom;
+}
+
+/* Верхний и боковые края иллюстрации переходят в фон страницы. */
+.page-career .career-art img {
+    mask-image:
+        linear-gradient(to bottom, transparent, #000 5%, #000 96%, transparent),
+        linear-gradient(to right, #000 87%, transparent);
+    mask-composite: intersect;
+}
+
+@media (max-width: 991px) {
+    .page-career .career-art img {
+        mask-image:
+            linear-gradient(to bottom, transparent, #000 5%, #000 96%, transparent),
+            linear-gradient(to right, transparent, #000 29%, #000 71%, transparent);
+    }
+}
