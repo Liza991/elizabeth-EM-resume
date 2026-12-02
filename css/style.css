@@ -4379,3 +4379,82 @@ h1,h2,h3,.brand,.card-caption h2,.career-divider,.career-intro h2,.future-panel 
         font-size: 23px;
     }
 }
+
+/* Свет, глубина и мягкая композиция портфолио. */
+.site-shell {
+    background:
+        radial-gradient(ellipse at 24% 18%, rgba(50, 89, 133, 0.72), transparent 38%),
+        radial-gradient(ellipse at 86% 78%, rgba(37, 70, 111, 0.5), transparent 37%),
+        radial-gradient(ellipse at 58% 31%, rgba(77, 17, 43, 0.17), transparent 28%),
+        linear-gradient(118deg, #0b1828 0%, #070d17 56%, #0c1929 100%);
+}
+.hero-art {
+    isolation: isolate;
+}
+.hero-art::before {
+    content: "";
+    position: absolute;
+    inset: 3% 3% 0 7%;
+    z-index: -1;
+    border-radius: 50%;
+    background: radial-gradient(ellipse, rgba(102, 158, 222, 0.26), transparent 68%);
+    filter: blur(25px);
+    pointer-events: none;
+}
+.portrait {
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 85%, rgba(0, 0, 0, 0.85) 93%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 0%, #000 85%, rgba(0, 0, 0, 0.85) 93%, transparent 100%);
+    filter: brightness(1.09) contrast(1.03) drop-shadow(0 0 20px rgba(123, 173, 238, 0.42));
+}
+.script-name,
+.script-heading-text {
+    color: #b51d4a;
+    text-shadow: 0 0 2px rgba(248, 103, 151, 0.38), 0 0 18px rgba(180, 26, 79, 0.25);
+}
+.site-nav nav .active {
+    background: linear-gradient(180deg, #a52550 0%, #781431 55%, #3d1025 100%);
+    border-color: rgba(245, 180, 205, 0.82);
+    box-shadow: inset 0 0 12px rgba(255, 215, 231, 0.28), 0 0 18px rgba(181, 32, 85, 0.32);
+}
+.student-tag span,
+.pink-star,
+.experience p::before,
+.achievement-note .note-star {
+    color: #e05b8b;
+    text-shadow: 0 0 11px rgba(238, 70, 135, 0.65);
+}
+.project-card,
+.glass-panel,
+.focus-card,
+.future-panel {
+    border-color: rgba(213, 230, 250, 0.72);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 0 18px rgba(113, 162, 219, 0.12);
+}
+.project-card img {
+    filter: brightness(1.12) saturate(1.12);
+}
+.project-card::after {
+    background: linear-gradient(180deg, rgba(5, 10, 17, 0) 0%, rgba(5, 10, 17, 0.05) 34%, rgba(5, 10, 17, 0.5) 68%, rgba(5, 10, 17, 0.96) 100%);
+}
+.lily {
+    opacity: 0.92;
+    filter: brightness(1.12) drop-shadow(0 0 16px rgba(136, 186, 245, 0.33));
+}
+.footer-line i {
+    background: #e34f86;
+    filter: drop-shadow(0 0 10px rgba(255, 78, 142, 0.9));
+}
+@media (max-width: 575px) {
+    .hero-art {
+        height: 370px;
+    }
+    .portrait {
+        max-width: 100%;
+        object-fit: contain;
+    }
+    .script-name {
+        font-size: clamp(43px, 12.5vw, 66px);
+        overflow-wrap: normal;
+        white-space: nowrap;
+    }
+}
