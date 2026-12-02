@@ -20,7 +20,8 @@
 
 .works-heading .script-heading-text,
 .career-heading .script-heading-text {
-    color: #ef7296;
+    color: #ca4e66;
+    text-shadow: 0 0 14px rgba(109, 15, 42, .55);
 }
 
 .page-career .career-art img {
@@ -355,4 +356,36 @@
     .works-main {
         width: calc(100% - 32px);
     }
+}
+
+/* Описание проектов и библиографические данные в карточках. */
+.project-modal .section-kicker {
+    margin-bottom: 12px;
+    color: #dec1cc;
+    font-size: .875rem;
+    letter-spacing: .04em;
+}
+
+.project-modal .modal-body h2 {
+    overflow-wrap: break-word;
+    text-wrap: pretty;
+}
+
+.case-result,
+.case-source {
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(195, 205, 223, .27);
+}
+
+.case-result h3,
+.case-source h3 {
+    margin: 0 0 6px;
+    color: #f0e2e8;
+    font: 600 1rem/1.35 var(--body);
+}
+
+.case-source p {
+    color: #ced7e5;
+    line-height: 1.55;
 }
