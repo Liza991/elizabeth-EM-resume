@@ -4458,3 +4458,98 @@ h1,h2,h3,.brand,.card-caption h2,.career-divider,.career-intro h2,.future-panel 
         white-space: nowrap;
     }
 }
+
+/* Портрет опирается на нижнюю границу первого блока. */
+@media (min-width: 992px) {
+    .home-hero {
+        align-items: stretch;
+    }
+    .hero-art {
+        align-self: stretch;
+        height: auto;
+        min-height: 640px;
+    }
+    .portrait {
+        top: auto;
+        bottom: 0;
+        left: 50%;
+        width: auto;
+        height: auto;
+        max-height: 100%;
+        max-width: 100%;
+        transform: translateX(-50%);
+        object-position: center bottom;
+        -webkit-mask-image: none;
+        mask-image: none;
+    }
+}
+/* У рукописных букв длинные выносные элементы: даём им место. */
+.hero-heading {
+    padding-bottom: 48px;
+    margin-bottom: 0;
+}
+.script-name {
+    line-height: 1.45;
+    margin-bottom: 0;
+}
+.works-heading h1,
+.career-heading h1 {
+    padding-top: 20px;
+    padding-bottom: 28px;
+}
+.works-heading .script-heading-text,
+.career-heading .script-heading-text {
+    line-height: 1.5;
+}
+.home-cards .card-caption h2 {
+    white-space: normal;
+    line-height: 1.15;
+}
+.project-card img {
+    object-fit: cover;
+    object-position: 50% 40%;
+}
+.eye-detail,
+.doll-frame,
+.career-art img {
+    image-rendering: auto;
+}
+@media (max-width: 991px) {
+    .hero-art {
+        height: clamp(400px, 70vw, 560px);
+    }
+    .portrait {
+        top: auto;
+        bottom: 0;
+        height: 100%;
+        -webkit-mask-image: none;
+        mask-image: none;
+    }
+    .hero-heading {
+        padding-bottom: 40px;
+    }
+}
+@media (max-width: 575px) {
+    .hero-art {
+        height: 370px;
+    }
+    .hero-heading {
+        padding-bottom: 36px;
+    }
+    .script-name {
+        font-size: clamp(38px, 12vw, 63px);
+        line-height: 1.5;
+    }
+    .works-heading h1,
+    .career-heading h1 {
+        padding-top: 12px;
+        padding-bottom: 20px;
+    }
+    .doll-frame {
+        display: block;
+        width: min(45%, 180px);
+        height: auto;
+        margin: 8px auto 0;
+        transform: none;
+    }
+}
