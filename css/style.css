@@ -4553,3 +4553,37 @@ h1,h2,h3,.brand,.card-caption h2,.career-divider,.career-intro h2,.future-panel 
         transform: none;
     }
 }
+
+/* Цветок расположен перед портретом, ленты остаются в глубине. */
+.page-home .decor {
+    z-index: auto;
+}
+.page-home .ribbons {
+    z-index: -1;
+}
+.page-home .lily {
+    z-index: 3;
+}
+@media (max-width: 991px) {
+    .page-home .lily {
+        opacity: .68;
+        width: clamp(95px, 20vw, 170px);
+        top: 420px;
+    }
+}
+/* Новые изображения подготовлены с сохранением стиля макета. */
+.page-home .doll-frame {
+    clip-path: inset(0 0 9% 0);
+}
+.page-home .eye-detail {
+    width: 31%;
+}
+@media (max-width: 575px) {
+    .page-home .eye-detail {
+        width: 24%;
+    }
+}
+/* Убираем случайную подпись на краю иллюстрации, сохраняя рамку. */
+.page-home .doll-frame {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 22% 100%, 22% 89%, 0 89%);
+}
